@@ -105,7 +105,9 @@
     "ed975255eba30345de74936e24b9b3090f26ed7e",
     "f3732871371819532416cf2ec03ea103a3d61802"
   ],
-  "sha256": [],
+  "sha256": [
+    "48f07652abed27f76fa4c1217f7b8ec4e60ae04e3d183a4bf03b583449197c31"
+  ],
   "process_names": [
     "vo1d",
     "wd"
@@ -115,7 +117,8 @@
     "bitemores.com",
     "catmos99.com",
     "gecsge4e1e5427f8.com",
-    "meiboot.com"
+    "meiboot.com",
+    "pxleo5fbca7141b5.com"
   ],
   "ips": [
     "38.46.218.34",
